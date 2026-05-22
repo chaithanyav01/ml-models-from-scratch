@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model Checkpoints
+outputs/checkpoints/
+
+# Plots
+outputs/plots/
+
+# Dataset Files
+data/classification/
+data/clustering/
+data/vision/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
